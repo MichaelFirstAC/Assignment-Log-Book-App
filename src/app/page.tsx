@@ -201,7 +201,7 @@ export default function Home() {
   return (
     <main className="mx-auto min-h-screen w-full max-w-6xl p-6">
       <div className="mb-6 flex items-center justify-between">
-        <h1 className="text-2xl font-bold">YourName Assignment Log Book App</h1>
+        <h1 className="text-2xl font-bold">Michael Assignment Log Book App</h1>
         <a className="text-sm underline" href="/api-docs">
           API Docs
         </a>
